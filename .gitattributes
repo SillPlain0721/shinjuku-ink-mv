@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=crlf
+*.mp4 binary
+*.m4a binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.npy binary
+board/data.js linguist-generated=true
+media/frame_checks.sha256 linguist-generated=true
+media/beats.json linguist-generated=true
+board/cels/* linguist-generated=true
