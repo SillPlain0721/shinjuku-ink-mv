@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新宿決戦 · 动画工程 V7</title>
+<link rel="stylesheet" href="board/studio.css">
+<header>
+  <div class="brand"><svg width="34" height="30" viewBox="0 0 34 30" fill="#ff614e"><path d="M8 2H18L8 28H0Z M21 2H32L25 20H14Z M13 23H24L22 28H11Z"/></svg><b>新宿決戦</b></div><span class="spec">动画工程 &nbsp; / &nbsp; V7</span>
+  <nav><a href="工程说明.md" target="_blank">说明</a><a href="分镜表.csv" download>分镜表 ↗</a>
+    <button id="load" title="载入编辑后的 JSON">载入参数</button><input id="file" type="file" accept=".json" hidden><button id="save" class="primary">导出参数 ↓</button>
+  </nav>
+</header>
+<main>
+  <aside class="left"><div class="panelHead"><b>分镜</b><span id="count">166 镜</span></div>
+    <div class="search"><input id="search" placeholder="搜索镜号、镜名或函数" aria-label="搜索镜头"></div><div id="shots"></div>
+  </aside>
+  <section>
+    <div class="scene"><span id="number"></span><b id="title"></b><span id="resolution">预览 &nbsp; 960 × 540</span></div>
+    <div class="stage" id="stage">
+      <video playsinline preload="auto" id="player" src="media/preview.mp4"></video>
+      <canvas id="cel" width="640" height="360" hidden></canvas><span id="layerBadge" hidden>合成前 · 镜头中帧</span>
+    </div>
+    <input class="seek" type="range" id="seek" aria-label="全片进度" min="0" max="6598" value="58">
+    <div class="transport">
+      <span id="clock"></span><div class="group">
+        <button id="prev" title="上一镜 [">⏮</button><button id="back" title="上一帧 ←">❮</button>
+        <button id="play" title="播放 / 暂停 空格">▶</button><button id="forward" title="下一帧 →">❯</button>
+        <button id="next" title="下一镜 ]">⏭</button></div><div class="end">
+        <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option></select>
+        <button id="full" title="全屏">⛶</button></div>
+    </div>
+  </section>
+  <aside class="right">
+    <div class="tabs"><button class="active" id="editTab">镜头参数</button><button id="codeTab">绘图源码</button></div>
+    <div id="editor">
+      <div class="caption"><b>合成前分层</b><button id="compare">查看分层</button></div>
+      <div id="planes"></div><div class="caption"><b>构图与光效</b><button id="reset">恢复本镜</button></div>
+      <div id="props"></div><p>分层预览使用本镜中帧。参数导出后用 Python 重绘，播放时展示原版代理。</p>
+    </div>
+    <div id="codeNav" hidden></div>
+  </aside>
+</main>
+<footer>
+ <div class="info"><b>时间线</b><span>1920 × 1080 &nbsp; / &nbsp; 60 fps &nbsp; / &nbsp; 6,599 帧</span><small id="time">00:00:00</small><span class="hit">◆ &nbsp;45 个冲击点</span></div>
+ <div id="track"><div id="acts"></div><canvas id="wave"></canvas><div id="needle"></div></div>
+ <div class="legend"><span>♪ &nbsp; 雨爱版 · 原曲</span><span>空格 播放 &nbsp; · &nbsp; ← → 逐帧 &nbsp; · &nbsp; [ ] 切镜</span></div>
+</footer>
+<dialog id="reader"><div class="codeHead"><select id="files"></select><b id="def"></b><button id="copy">复制代码</button><button id="close">关闭 ✕</button></div><pre id="source"></pre></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="board/data.js"></script>
+<script src="board/studio.js"></script>
+</html>

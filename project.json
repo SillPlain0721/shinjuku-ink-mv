@@ -1,0 +1,842 @@
+{
+  "schema": "shinjuku-ink/v7",
+  "title": "人外魔境新宿決戦 · 五条悟 VS 两面宿傩",
+  "render": {
+    "width": 1920,
+    "fps": 60,
+    "jobs": 6,
+    "encoder": "auto"
+  },
+  "shots": {
+    "leader": {
+      "title": "黑场引子",
+      "values": {},
+      "keys": []
+    },
+    "winter": {
+      "title": "白发与飞鸟",
+      "values": {},
+      "keys": []
+    },
+    "diptych": {
+      "title": "咒术回战·双页题字",
+      "values": {},
+      "keys": []
+    },
+    "address": {
+      "title": "新宿·十二月二十四日",
+      "values": {},
+      "keys": []
+    },
+    "rooftop": {
+      "title": "楼顶三人",
+      "values": {},
+      "keys": []
+    },
+    "hello": {
+      "title": "高专的招呼",
+      "values": {},
+      "keys": []
+    },
+    "startled": {
+      "title": "五条悟回首",
+      "values": {},
+      "keys": []
+    },
+    "answer": {
+      "title": "嘴角的回应",
+      "values": {},
+      "keys": []
+    },
+    "strings": {
+      "title": "琴弦初响",
+      "values": {},
+      "keys": []
+    },
+    "offering": {
+      "title": "歌姬起舞",
+      "values": {},
+      "keys": []
+    },
+    "whirl": {
+      "title": "长袖回旋",
+      "values": {},
+      "keys": []
+    },
+    "goodbye": {
+      "title": "拍肩道别",
+      "values": {},
+      "keys": []
+    },
+    "students": {
+      "title": "学生群像",
+      "values": {},
+      "keys": []
+    },
+    "visitors": {
+      "title": "出战前的同伴",
+      "values": {},
+      "keys": []
+    },
+    "promise": {
+      "title": "五条悟脱下外衣",
+      "values": {},
+      "keys": []
+    },
+    "pause": {
+      "title": "短暂黑场",
+      "values": {},
+      "keys": []
+    },
+    "awakening": {
+      "title": "宿傩睁眼",
+      "values": {},
+      "keys": []
+    },
+    "challenger": {
+      "title": "红光下的挑战者",
+      "values": {},
+      "keys": []
+    },
+    "overlook": {
+      "title": "高楼之间的背影",
+      "values": {},
+      "keys": []
+    },
+    "solo": {
+      "title": "乐岩寺拨弦",
+      "values": {},
+      "keys": []
+    },
+    "screen": {
+      "title": "伊地知张帐",
+      "values": {},
+      "keys": []
+    },
+    "spectacles": {
+      "title": "眼镜里的反光",
+      "values": {},
+      "keys": []
+    },
+    "current": {
+      "title": "风中撑起的帐",
+      "values": {},
+      "keys": []
+    },
+    "dancerfoot": {
+      "title": "踏步",
+      "values": {},
+      "keys": []
+    },
+    "mudra": {
+      "title": "手指结印",
+      "values": {},
+      "keys": []
+    },
+    "laurel": {
+      "title": "舞袖拂面",
+      "values": {},
+      "keys": []
+    },
+    "lake": {
+      "title": "水纹向外扩散",
+      "values": {},
+      "keys": []
+    },
+    "chord": {
+      "title": "琴颈与左手",
+      "values": {},
+      "keys": []
+    },
+    "arpeggio": {
+      "title": "拨片扫弦",
+      "values": {},
+      "keys": []
+    },
+    "stormfront": {
+      "title": "远方咒力汇聚",
+      "values": {},
+      "keys": []
+    },
+    "stitches": {
+      "title": "额间缝线",
+      "values": {},
+      "keys": []
+    },
+    "vigil": {
+      "title": "远处的注视",
+      "values": {},
+      "keys": []
+    },
+    "invocation": {
+      "title": "输出 200% · 蓄力",
+      "values": {},
+      "keys": []
+    },
+    "palm": {
+      "title": "宿傩抬掌",
+      "values": {},
+      "keys": []
+    },
+    "filament": {
+      "title": "紫光收束",
+      "values": {},
+      "keys": []
+    },
+    "block": {
+      "title": "迎击的手",
+      "values": {},
+      "keys": []
+    },
+    "launch": {
+      "title": "茈·释放",
+      "values": {},
+      "keys": []
+    },
+    "catch": {
+      "title": "双掌抵挡",
+      "values": {},
+      "keys": []
+    },
+    "blueeye": {
+      "title": "六眼近景",
+      "values": {},
+      "keys": []
+    },
+    "aim": {
+      "title": "弹指瞄准",
+      "values": {},
+      "keys": []
+    },
+    "eruption": {
+      "title": "紫光贯穿街区",
+      "values": {},
+      "keys": []
+    },
+    "streets": {
+      "title": "近身突入",
+      "values": {},
+      "keys": []
+    },
+    "firsthook": {
+      "title": "横拳被挡",
+      "values": {},
+      "keys": []
+    },
+    "grapple": {
+      "title": "高踢与擒拿",
+      "values": {},
+      "keys": []
+    },
+    "catapult": {
+      "title": "甩向街面",
+      "values": {},
+      "keys": []
+    },
+    "stripes": {
+      "title": "贴地着陆",
+      "values": {},
+      "keys": []
+    },
+    "push": {
+      "title": "蹬地追击",
+      "values": {},
+      "keys": []
+    },
+    "apex": {
+      "title": "凌空翻身",
+      "values": {},
+      "keys": []
+    },
+    "runway": {
+      "title": "高架路面",
+      "values": {},
+      "keys": []
+    },
+    "sundog": {
+      "title": "逆光闪切",
+      "values": {},
+      "keys": []
+    },
+    "bridge": {
+      "title": "越过护栏",
+      "values": {},
+      "keys": []
+    },
+    "underdeck": {
+      "title": "桥下仰视",
+      "values": {},
+      "keys": []
+    },
+    "overturn": {
+      "title": "掀起混凝土",
+      "values": {},
+      "keys": []
+    },
+    "pitch": {
+      "title": "投掷",
+      "values": {},
+      "keys": []
+    },
+    "endwall": {
+      "title": "碎墙压镜",
+      "values": {},
+      "keys": []
+    },
+    "windup": {
+      "title": "宿傩蓄势",
+      "values": {},
+      "keys": []
+    },
+    "whiplash": {
+      "title": "五条悟抬颏",
+      "values": {},
+      "keys": []
+    },
+    "rift": {
+      "title": "斩线掠过",
+      "values": {},
+      "keys": []
+    },
+    "follow": {
+      "title": "肩前交锋",
+      "values": {},
+      "keys": []
+    },
+    "listen": {
+      "title": "六眼侧写",
+      "values": {},
+      "keys": []
+    },
+    "collapse": {
+      "title": "楼体崩塌",
+      "values": {},
+      "keys": []
+    },
+    "shaft": {
+      "title": "坠入电梯井",
+      "values": {},
+      "keys": []
+    },
+    "shutter": {
+      "title": "宿傩踏门",
+      "values": {},
+      "keys": []
+    },
+    "reverse": {
+      "title": "五条悟反身",
+      "values": {},
+      "keys": []
+    },
+    "knuckles": {
+      "title": "双拳对冲",
+      "values": {},
+      "keys": []
+    },
+    "split": {
+      "title": "电梯断裂",
+      "values": {},
+      "keys": []
+    },
+    "hush": {
+      "title": "双领域前的黑场",
+      "values": {},
+      "keys": []
+    },
+    "infinity": {
+      "title": "无量空处·交指",
+      "values": {},
+      "keys": []
+    },
+    "malevolent": {
+      "title": "伏魔御厨子·合掌",
+      "values": {},
+      "keys": []
+    },
+    "gape": {
+      "title": "祭坛巨口",
+      "values": {},
+      "keys": []
+    },
+    "maw": {
+      "title": "御厨子显现",
+      "values": {},
+      "keys": []
+    },
+    "sanctum": {
+      "title": "领域中的五条悟",
+      "values": {},
+      "keys": []
+    },
+    "whisper": {
+      "title": "暗处低语",
+      "values": {},
+      "keys": []
+    },
+    "chant": {
+      "title": "宿傩结契",
+      "values": {},
+      "keys": []
+    },
+    "jugular": {
+      "title": "斩击及颈",
+      "values": {},
+      "keys": []
+    },
+    "recoil": {
+      "title": "承受斩击",
+      "values": {},
+      "keys": []
+    },
+    "reversal": {
+      "title": "反转术式",
+      "values": {},
+      "keys": []
+    },
+    "heal": {
+      "title": "掌心愈合",
+      "values": {},
+      "keys": []
+    },
+    "returnseal": {
+      "title": "再次结印",
+      "values": {},
+      "keys": []
+    },
+    "incursion": {
+      "title": "闯入神龛",
+      "values": {},
+      "keys": []
+    },
+    "bloodgate": {
+      "title": "斩线开门",
+      "values": {},
+      "keys": []
+    },
+    "lattice": {
+      "title": "交错斩网",
+      "values": {},
+      "keys": []
+    },
+    "above": {
+      "title": "俯瞰领域",
+      "values": {},
+      "keys": []
+    },
+    "sentry": {
+      "title": "宿傩垂眸",
+      "values": {},
+      "keys": []
+    },
+    "stormcut": {
+      "title": "斩线横扫",
+      "values": {},
+      "keys": []
+    },
+    "breach": {
+      "title": "杀入近身",
+      "values": {},
+      "keys": []
+    },
+    "duck": {
+      "title": "俯身闪避",
+      "values": {},
+      "keys": []
+    },
+    "strikeback": {
+      "title": "蓝拳反击",
+      "values": {},
+      "keys": []
+    },
+    "floorhit": {
+      "title": "坠地一击",
+      "values": {},
+      "keys": []
+    },
+    "tiles": {
+      "title": "碎砖迸裂",
+      "values": {},
+      "keys": []
+    },
+    "recoverstance": {
+      "title": "调整重心",
+      "values": {},
+      "keys": []
+    },
+    "clinch": {
+      "title": "肩臂锁定",
+      "values": {},
+      "keys": []
+    },
+    "shortfuse": {
+      "title": "近距离的赫",
+      "values": {},
+      "keys": []
+    },
+    "eclipse": {
+      "title": "赫·白闪",
+      "values": {},
+      "keys": []
+    },
+    "expelled": {
+      "title": "轰出领域",
+      "values": {},
+      "keys": []
+    },
+    "horizon": {
+      "title": "领域外壳",
+      "values": {},
+      "keys": []
+    },
+    "close": {
+      "title": "球体闭合",
+      "values": {},
+      "keys": []
+    },
+    "skid": {
+      "title": "路口急停",
+      "values": {},
+      "keys": []
+    },
+    "warning": {
+      "title": "五条悟伸手",
+      "values": {},
+      "keys": []
+    },
+    "stunned": {
+      "title": "术式过载",
+      "values": {},
+      "keys": []
+    },
+    "alley": {
+      "title": "红色巷道",
+      "values": {},
+      "keys": []
+    },
+    "blood": {
+      "title": "血迹与阴影",
+      "values": {},
+      "keys": []
+    },
+    "counterpart": {
+      "title": "宿傩的回应",
+      "values": {},
+      "keys": []
+    },
+    "thunderclap": {
+      "title": "轰鸣揭白",
+      "values": {},
+      "keys": []
+    },
+    "eruption2": {
+      "title": "宿傩反应特写",
+      "values": {},
+      "keys": []
+    },
+    "recover": {
+      "title": "五条悟抬头",
+      "values": {},
+      "keys": []
+    },
+    "bluewind": {
+      "title": "苍缠上指节",
+      "values": {},
+      "keys": []
+    },
+    "barrage": {
+      "title": "连拳突进",
+      "values": {},
+      "keys": []
+    },
+    "compress": {
+      "title": "抱架防守",
+      "values": {},
+      "keys": []
+    },
+    "smash": {
+      "title": "重拳命中",
+      "values": {},
+      "keys": []
+    },
+    "roundhouse": {
+      "title": "回旋踢",
+      "values": {},
+      "keys": []
+    },
+    "vanish": {
+      "title": "速度残影",
+      "values": {},
+      "keys": []
+    },
+    "evasion": {
+      "title": "擦身躲避",
+      "values": {},
+      "keys": []
+    },
+    "spiral": {
+      "title": "反手引弧",
+      "values": {},
+      "keys": []
+    },
+    "bead": {
+      "title": "指尖红光",
+      "values": {},
+      "keys": []
+    },
+    "vermilion": {
+      "title": "赫·反相",
+      "values": {},
+      "keys": []
+    },
+    "ignition": {
+      "title": "红光点燃",
+      "values": {},
+      "keys": []
+    },
+    "intercept": {
+      "title": "背后追击",
+      "values": {},
+      "keys": []
+    },
+    "threshold": {
+      "title": "伏身冲刺",
+      "values": {},
+      "keys": []
+    },
+    "blackout": {
+      "title": "黑场切点",
+      "values": {},
+      "keys": []
+    },
+    "blackprep": {
+      "title": "黑闪·压拳",
+      "values": {},
+      "keys": []
+    },
+    "blackflash": {
+      "title": "黑闪·命中",
+      "values": {},
+      "keys": []
+    },
+    "aftershock": {
+      "title": "掠过法轮",
+      "values": {},
+      "keys": []
+    },
+    "wheel": {
+      "title": "八辐法轮",
+      "values": {},
+      "keys": []
+    },
+    "emergence": {
+      "title": "魔虚罗现形",
+      "values": {},
+      "keys": []
+    },
+    "colossus": {
+      "title": "神将正面",
+      "values": {},
+      "keys": []
+    },
+    "premonition": {
+      "title": "预感",
+      "values": {},
+      "keys": []
+    },
+    "scarbind": {
+      "title": "斩痕与应对",
+      "values": {},
+      "keys": []
+    },
+    "crescent": {
+      "title": "弧形突击",
+      "values": {},
+      "keys": []
+    },
+    "clash": {
+      "title": "迎面交锋",
+      "values": {},
+      "keys": []
+    },
+    "channel": {
+      "title": "斩击贯穿",
+      "values": {},
+      "keys": []
+    },
+    "knees": {
+      "title": "膝部卸力",
+      "values": {},
+      "keys": []
+    },
+    "loss": {
+      "title": "断袖飞起",
+      "values": {},
+      "keys": []
+    },
+    "witness": {
+      "title": "神将俯视",
+      "values": {},
+      "keys": []
+    },
+    "vertical": {
+      "title": "垂直坠落",
+      "values": {},
+      "keys": []
+    },
+    "pursuit": {
+      "title": "玻璃幕墙追逐",
+      "values": {},
+      "keys": []
+    },
+    "skyfall": {
+      "title": "转身下落",
+      "values": {},
+      "keys": []
+    },
+    "trajectory": {
+      "title": "手部透视",
+      "values": {},
+      "keys": []
+    },
+    "cobalt": {
+      "title": "苍·凝聚",
+      "values": {},
+      "keys": []
+    },
+    "implosion": {
+      "title": "苍·压缩",
+      "values": {},
+      "keys": []
+    },
+    "drag": {
+      "title": "引力牵引",
+      "values": {},
+      "keys": []
+    },
+    "horizon2": {
+      "title": "冲击波离开幕墙",
+      "values": {},
+      "keys": []
+    },
+    "regrowth": {
+      "title": "断臂再生",
+      "values": {},
+      "keys": []
+    },
+    "crossfire": {
+      "title": "双向交锋",
+      "values": {},
+      "keys": []
+    },
+    "crush": {
+      "title": "重击反相",
+      "values": {},
+      "keys": []
+    },
+    "counter": {
+      "title": "旋身反击",
+      "values": {},
+      "keys": []
+    },
+    "turnshot": {
+      "title": "瞬间转场",
+      "values": {},
+      "keys": []
+    },
+    "contact": {
+      "title": "手腕互锁",
+      "values": {},
+      "keys": []
+    },
+    "flung": {
+      "title": "甩向楼宇",
+      "values": {},
+      "keys": []
+    },
+    "riven": {
+      "title": "墙体破裂",
+      "values": {},
+      "keys": []
+    },
+    "atrium": {
+      "title": "穿过办公层",
+      "values": {},
+      "keys": []
+    },
+    "twinlights": {
+      "title": "暗处双眼",
+      "values": {},
+      "keys": []
+    },
+    "redshift": {
+      "title": "赫·起势",
+      "values": {},
+      "keys": []
+    },
+    "loft": {
+      "title": "高举手臂",
+      "values": {},
+      "keys": []
+    },
+    "zenith": {
+      "title": "赫·升空",
+      "values": {},
+      "keys": []
+    },
+    "pupils": {
+      "title": "宿傩的瞳孔",
+      "values": {},
+      "keys": []
+    },
+    "pursuit2": {
+      "title": "魔虚罗追击",
+      "values": {},
+      "keys": []
+    },
+    "updraft": {
+      "title": "抬头看向天际",
+      "values": {},
+      "keys": []
+    },
+    "satellite": {
+      "title": "苍与赫的轨迹",
+      "values": {},
+      "keys": []
+    },
+    "airborne": {
+      "title": "空中截击",
+      "values": {},
+      "keys": []
+    },
+    "conjunction": {
+      "title": "苍赫相合",
+      "values": {},
+      "keys": []
+    },
+    "detonation": {
+      "title": "虚式茈·爆发",
+      "values": {},
+      "keys": []
+    },
+    "cinder": {
+      "title": "宿傩倚墙",
+      "values": {},
+      "keys": []
+    },
+    "footfall": {
+      "title": "落脚与余烬",
+      "values": {},
+      "keys": []
+    },
+    "survivor": {
+      "title": "五条悟从烟中走出",
+      "values": {},
+      "keys": []
+    },
+    "tailblack": {
+      "title": "黑场收尾",
+      "values": {},
+      "keys": []
+    }
+  }
+}

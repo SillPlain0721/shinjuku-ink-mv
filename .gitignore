@@ -1,0 +1,34 @@
+# Local renders and work files
+/renders/
+/fonts/
+/my_edit*.json
+/edits/
+/scratch/
+*.264
+*.log
+*.zip
+*.bundle
+*.bak
+*.tmp
+*.mp4
+!media/preview.mp4
+*.m4a
+!media/rain_original.m4a
+
+# Python, local settings and credentials
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
